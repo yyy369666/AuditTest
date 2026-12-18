@@ -1,5 +1,7 @@
 # AuditTest
 
+[![CI](https://github.com/yyy369666/AuditTest/actions/workflows/ci.yml/badge.svg)](https://github.com/yyy369666/AuditTest/actions/workflows/ci.yml)
+
 用 Java 17 和 JUnit 5 对 ContentGuard 进行 HTTP 黑盒回归测试。测试通过真实接口写入随机笔记 ID，不依赖已有数据。请使用独立测试库。
 
 [查看样例报告](example-report.md) · [测试代码](AuditTest.java) · [合成样本](cases.tsv)
@@ -34,6 +36,6 @@ java -jar build/junit.jar execute -cp build -c AuditTest --reports-dir build/res
 
 GitHub Actions 使用同一账号下公开的 ContentGuard 默认分支，编译后启动服务，上传 Markdown 和 JUnit XML。若上游私有或不在同一账号，请使用本地流程。
 
-## 持续集成模板
+## 持续集成
 
-ci.example.yml 为未启用的 GitHub Actions 示例。具有工作流写入权限的维护者可将其放入 .github/workflows/ci.yml 后启用。当前测试结果来自本地运行。
+推送代码、提交拉取请求或手动触发时运行测试。查看 [GitHub Actions 运行记录](https://github.com/yyy369666/AuditTest/actions/workflows/ci.yml) 或 [工作流配置](.github/workflows/ci.yml)。
