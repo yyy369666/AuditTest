@@ -1,0 +1,5 @@
+build/
+*.jar
+*.class
+*.db*
+.idea/
